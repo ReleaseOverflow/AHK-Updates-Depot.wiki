@@ -21,7 +21,7 @@ Reads ->Version and Build Numbers from the downloaded text.
 ------
 
 
-2. The Engine then reads the downloaded .cvi (Cloud Version Instruction) file, parsing the output into variables, proceeding to cut up the strings, removing everything except for what is needed by the given Engine's compiler input.
+*2*. The Engine then reads the downloaded .cvi (Cloud Version Instruction) file, parsing the output into variables, proceeding to cut up the strings, removing everything except for what is needed by the given Engine's compiler input.
 
 #### Example.
 
@@ -30,7 +30,7 @@ Reads ->Version and Build Numbers from the downloaded text ([This Instruction Fi
 ------
 
 
-3. Run the If/Then logic that checks that if the downloaded string version is higher than the in-built version string, then prompt the user to download, and / or make a section of the GUI notify you of pending releases when they are found to occur.
+*3*. Run the If/Then logic that checks that if the downloaded string version is higher than the in-built version string, then prompt the user to download, and / or make a section of the GUI notify you of pending releases when they are found to occur.
 
 #### Example.
 
