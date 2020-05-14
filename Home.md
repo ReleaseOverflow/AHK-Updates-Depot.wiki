@@ -17,6 +17,7 @@ Its purpose is to be used to notify the user that a new release of the respectiv
 - For StackExchange:
 Downloads ->[This Instruction File](https://github.com/ReleaseOverflow/AHK-Updates-Depot/blob/AO-Depot/StackExchange_projekt.cvi)
 Reads ->Version and Build Numbers from the downloaded text.
+
 ------
 
 
@@ -25,6 +26,7 @@ Reads ->Version and Build Numbers from the downloaded text.
 #### Example.
 
 Reads ->Version and Build Numbers from the downloaded text ([This Instruction File](https://github.com/ReleaseOverflow/AHK-Updates-Depot/blob/AO-Depot/StackExchange_projekt.cvi)).
+
 ------
 
 
@@ -33,5 +35,6 @@ Reads ->Version and Build Numbers from the downloaded text ([This Instruction Fi
 #### Example.
 
 If (CloudStringVerion) > (BakedStringVersion) ->New Version available.  Else, Return.
+
 ------
 
