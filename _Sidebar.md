@@ -6,4 +6,4 @@
 
 [LOGIC - Plain Example 2](#example-1)
 
-[LOGIC - Plain Example 3](#example-3)
+[LOGIC - Plain Example 3](#example-2)
