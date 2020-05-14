@@ -17,7 +17,7 @@ Its purpose is to be used to notify the user that a new release of the respectiv
 - For StackExchange:
 Downloads ->[This Instruction File](https://github.com/ReleaseOverflow/AHK-Updates-Depot/blob/AO-Depot/StackExchange_projekt.cvi)
 Reads ->Version and Build Numbers from the downloaded text.
-
+------
 
 
 2. The Engine then reads the downloaded .cvi (Cloud Version Instruction) file, parsing the output into variables, proceeding to cut up the strings, removing everything except for what is needed by the given Engine's compiler input.
@@ -25,7 +25,7 @@ Reads ->Version and Build Numbers from the downloaded text.
 #### Example.
 
 Reads ->Version and Build Numbers from the downloaded text ([This Instruction File](https://github.com/ReleaseOverflow/AHK-Updates-Depot/blob/AO-Depot/StackExchange_projekt.cvi)).
-
+------
 
 
 3. Run the If/Then logic that checks that if the downloaded string version is higher than the in-built version string, then prompt the user to download, and / or make a section of the GUI notify you of pending releases when they are found to occur.
@@ -33,5 +33,5 @@ Reads ->Version and Build Numbers from the downloaded text ([This Instruction Fi
 #### Example.
 
 If (CloudStringVerion) > (BakedStringVersion) ->New Version available.  Else, Return.
-
+------
 
